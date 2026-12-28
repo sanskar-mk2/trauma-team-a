@@ -71,7 +71,7 @@ class MarketVolume extends Component
                 }
             }
         }
-        $this->emit('reevaluate');
+        $this->dispatch('reevaluate');
     }
 
     public function render()

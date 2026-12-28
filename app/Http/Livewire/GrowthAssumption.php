@@ -52,7 +52,7 @@ class GrowthAssumption extends Component
                 }
             }
         }
-        $this->emit('reevaluate-after-growth-change', $this->matrix);
+        $this->dispatch('reevaluate-after-growth-change', matrix: $this->matrix);
     }
 
     public function calculate_perc($year, $strength, $reevaluate)
